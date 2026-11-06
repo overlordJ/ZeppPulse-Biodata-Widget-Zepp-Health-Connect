@@ -1,0 +1,6 @@
+{
+  "name": "ZeppPulse - Amazfit GTR 4 Android Widget & Health Hub",
+  "description": "Android home screen widget simulator, customizable battery refresh intervals, and daily activity trends for Amazfit GTR 4 & Zepp OS live biometrics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+    <linearGradient id="pulse" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ef4444"/>
+      <stop offset="50%" stop-color="#f43f5e"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Outer Rounded Container -->
+  <rect width="512" height="512" rx="128" fill="url(#bg)"/>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="none" stroke="#1e293b" stroke-width="4"/>
+  
+  <!-- Smartwatch Bezel Silhouette -->
+  <circle cx="256" cy="256" r="170" fill="#0f172a" stroke="url(#accent)" stroke-width="12"/>
+  <circle cx="256" cy="256" r="148" fill="#020617"/>
+  
+  <!-- Watch Crown Button -->
+  <rect x="430" y="236" width="20" height="40" rx="6" fill="#06b6d4"/>
+  
+  <!-- ECG Pulse Rhythm Wave -->
+  <path d="M 130 256 L 180 256 L 205 210 L 225 300 L 255 160 L 285 340 L 305 230 L 325 270 L 345 256 L 382 256" 
+        fill="none" 
+        stroke="url(#pulse)" 
+        stroke-width="14" 
+        stroke-linecap="round" 
+        stroke-linejoin="round"/>
+        
+  <!-- Subtle heart icon atop -->
+  <path d="M 256 128 C 250 114, 232 108, 220 120 C 206 134, 210 156, 256 190 C 302 156, 306 134, 292 120 C 280 108, 262 114, 256 128 Z"
+        fill="#ef4444" opacity="0.9"/>
+</svg>
