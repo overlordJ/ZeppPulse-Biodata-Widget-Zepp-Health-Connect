@@ -1,0 +1,52 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Top Watch Strap -->
+    <path
+        android:fillColor="#0EA5E9"
+        android:pathData="M43,21 L65,21 L63,34 L45,34 Z" />
+
+    <!-- Bottom Watch Strap -->
+    <path
+        android:fillColor="#0EA5E9"
+        android:pathData="M45,74 L63,74 L65,87 L43,87 Z" />
+
+    <!-- Watch Side Crown Button (GTR 4 style) -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M75,46 L79,46 L79,52 L75,52 Z" />
+
+    <!-- Watch Outer Bezel Ring -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M54,31 A23,23 0 1,0 54,77 A23,23 0 1,0 54,31 Z" />
+
+    <!-- Watch Inner Dark Screen -->
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M54,34 A20,20 0 1,0 54,74 A20,20 0 1,0 54,34 Z" />
+
+    <!-- Subtle Cyan Inner Ring -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#1E3A5F"
+        android:strokeWidth="1.5"
+        android:pathData="M54,37 A17,17 0 1,0 54,71 A17,17 0 1,0 54,37 Z" />
+
+    <!-- Live ECG Heartbeat Pulse Line -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#EF4444"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M37,55 L44,55 L48,45 L53,64 L58,48 L62,55 L71,55" />
+
+    <!-- Small Emerald Live Status Dot -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M54,41 A2,2 0 1,0 54,45 A2,2 0 1,0 54,41 Z" />
+</vector>

@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Amazfit BioData Widget</string>
+    <string name="widget_name">Amazfit Live BioData</string>
+    <string name="widget_description">Displays live heart rate, breathing, and steps from Amazfit/Zepp OS.</string>
+    <string name="title_heart_rate">Heart Rate</string>
+    <string name="title_breathing">Breathing</string>
+    <string name="title_steps">Steps</string>
+    <string name="unit_bpm">bpm</string>
+    <string name="unit_rpm">rpm</string>
+    <string name="unit_steps">steps</string>
+    <string name="mode_all">All Metrics</string>
+    <string name="mode_heart">Heart Rate Focus</string>
+    <string name="mode_breathing">Breathing Focus</string>
+    <string name="mode_steps">Steps Focus</string>
+    <string name="waiting_for_data">Waiting for Zepp data...</string>
+</resources>
