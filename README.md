@@ -4,6 +4,18 @@ An Android Home Screen Widget & companion dashboard designed for **Amazfit / Zep
 
 ---
 
+## Screenshots
+
+| Home Screen Widget (`4x4` Health Hub) | Home Screen Widget (Compact) |
+| :---: | :---: |
+| <img src="assets/screenshots/widget-4x4-home.jpg" width="260" alt="4x4 Health Hub Widget" /> | <img src="assets/screenshots/widget-compact-home.jpg" width="260" alt="Compact Home Widget" /> |
+
+| App Dashboard (Health Connect) | Display Mode & Simulator | Widget & Sync Settings |
+| :---: | :---: | :---: |
+| <img src="assets/screenshots/app-dashboard.jpg" width="220" alt="App Dashboard" /> | <img src="assets/screenshots/app-simulator.jpg" width="220" alt="Mode Selector and Simulator" /> | <img src="assets/screenshots/app-settings.jpg" width="220" alt="Widget and Sync Settings" /> |
+
+---
+
 ## Download & Verification (APK Release)
 
 Download the pre-built APK from the [**GitHub Releases**](https://github.com/overlordJ/Biodata-Widget---Zepp-App/releases) page:
